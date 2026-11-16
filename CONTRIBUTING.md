@@ -9,7 +9,7 @@ Before adding code, one question decides it: *does this serve getting a voice to
 ## Setup
 
 ```bash
-git clone https://github.com/ciroautuori/whispy.git
+git clone https://github.com/autcir/whispy.git
 cd whispy
 pip install -e '.[dev,ptt]'
 ```

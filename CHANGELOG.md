@@ -47,4 +47,4 @@ speak, release, and the text lands at the cursor.
   runs without Tk
 - CI hardened for hosts where `evdev` is absent
 
-[0.5.0]: https://github.com/ciroautuori/whispy/releases/tag/v0.5.0
+[0.5.0]: https://github.com/autcir/whispy/releases/tag/v0.5.0

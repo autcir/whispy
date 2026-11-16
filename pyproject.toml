@@ -45,10 +45,10 @@ pythonpath = ["."]
 addopts = "-q"
 
 [project.urls]
-Homepage = "https://github.com/ciroautuori/whispy"
-Repository = "https://github.com/ciroautuori/whispy"
-Issues = "https://github.com/ciroautuori/whispy/issues"
-Changelog = "https://github.com/ciroautuori/whispy/blob/main/CHANGES.md"
+Homepage = "https://github.com/autcir/whispy"
+Repository = "https://github.com/autcir/whispy"
+Issues = "https://github.com/autcir/whispy/issues"
+Changelog = "https://github.com/autcir/whispy/blob/main/CHANGES.md"
 
 [project.scripts]
 whispy = "whispy.__main__:main"

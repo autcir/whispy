@@ -4,8 +4,8 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 ![Ruff](https://img.shields.io/badge/Ruff-passed-261230?logo=ruff&logoColor=white)
 ![Wayland](https://img.shields.io/badge/Wayland-ready-brightgreen)
-![Stars](https://img.shields.io/github/stars/ciroautuori/whispy?style=social)
-![Last Commit](https://img.shields.io/github/last-commit/ciroautuori/whispy)
+![Stars](https://img.shields.io/github/stars/autcir/whispy?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/autcir/whispy)
 ![Version](https://img.shields.io/badge/version-0.5.0-green)
 
 **Hold a key. Speak. Release. The text lands at your cursor.**
@@ -36,7 +36,7 @@ Built on [whisper.cpp](https://github.com/ggerganov/whisper.cpp), for KDE, GNOME
 sudo pacman -S alsa-utils wl-clipboard ydotool libnotify python-evdev
 yay -S whisper.cpp-cuda          # or whisper.cpp for CPU-only
 
-git clone https://github.com/ciroautuori/whispy.git
+git clone https://github.com/autcir/whispy.git
 cd whispy
 ./install.sh
 ```
@@ -47,7 +47,7 @@ cd whispy
 # Debian/Ubuntu — Fedora: swap apt for dnf
 sudo apt install alsa-utils wl-clipboard ydotool libnotify-bin python3-evdev
 
-git clone https://github.com/ciroautuori/whispy.git
+git clone https://github.com/autcir/whispy.git
 cd whispy
 ./install.sh
 ```
@@ -432,4 +432,4 @@ MIT
 
 ---
 
-Built by [Ciro Autuori](https://github.com/ciroautuori).
+Built by [Ciro Autuori](https://github.com/autcir).
